@@ -1,16 +1,6 @@
-# test
+# Практическая работа №3
+## Выполнил: Лазарев Г.С. 
+## Группа: ЭФБО-10-23
 
-A new Flutter project.
+<img width="452" height="944" alt="Screenshot 2025-09-19 at 13 15 12" src="https://github.com/user-attachments/assets/913aeaa1-c315-4ea4-beef-34e9cbbbc5b0" /><img width="446" height="950" alt="Screenshot 2025-09-19 at 13 08 58" src="https://github.com/user-attachments/assets/e352f217-0cc9-43b0-8cab-3b9dbc8250db" />
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
